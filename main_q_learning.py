@@ -9,7 +9,7 @@ matriz = [
     ['.', 'z', '.', '.', '.', '.'],
     ['.', 'p', 'z', '.', '.', '.'],
     ['.', 'z', 'p', '.', 'z', 'p'],
-    ['.', 'z', 'z', '.', 'p', 'p'],
+    ['*', 'z', 'z', '.', 'p', 'p'],
 ]
 
 TOTAL_TENTATIVAS = 10000 
@@ -29,6 +29,7 @@ def pegar_recompensa(L, C, grid_atual):
     if item == 'p': return 50   # recompensa presente aumentada
     if item == 'z': return -100 # zumbi
     if item == '.': return -0.1 # caminho vazio
+    if item == '*': return 0.0 # saida
     return -0.1                 # Inicio
 
 def treinar():
