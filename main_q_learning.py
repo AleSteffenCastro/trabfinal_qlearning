@@ -91,7 +91,7 @@ def treinar():
 
 def mostrar_resultado():
     grid_img = np.ones((6, 6, 3)) * 0.7
-    cores = {'S':(0,0,1), '.':(1,1,1), 'z':(1,0,0), 'p':(0,1,0)}
+    cores = {'S':(0,0,1), '.':(1,1,1), 'z':(1,0,0), 'p':(0,1,0), '*':(1,0,1)}
 
     for i in range(6):
         for j in range(6):
